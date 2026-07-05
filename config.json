@@ -1,0 +1,142 @@
+{
+  "groups": [
+    {
+      "group_name": "逆向工具",
+      "apps": [
+        {
+          "name": "MT管理器",
+          "icon": "https://icdn.binmt.cc/2606/6a42fece92c24.png",
+          "version": "2.26.7",
+          "update_date": "2026-07-03",
+          "desc": "MT管理器是一款强大的文件管理工具和APK逆向修改神器。如果你喜欢它的双窗口操作风格，可以单纯地把它当成文件管理器使用。如果你对修改APK有深厚的兴趣，那么你可以用它做许许多多的事，例如汉化应用、替换资源、修改布局、修改逻辑代码、资源混淆、去除签名校验等，主要取决于你如何使用。\n\n\n目前主要功能有：\n\n- 文件复制、移动、创建软链接、重命名、删除、创建文件(夹)，文件批量操作。获取 Root 权限后可访问系统目录，挂载文件系统为读写，修改文件权限和所有者。\n\n- 像 WinRAR 那样打开 ZIP 格式文件，可以对 ZIP 内的文件进行删除、重命名、移动，添加/替换外部文件到 ZIP 中，无需解压后再重新打包，同时支持单独解压 ZIP 内的部分文件。\n\n- 自带强大的文本编辑器，可以流畅编辑大文本文件，支持设置是否显示行号、开关自动换行、双指缩放字体大小、自动识别编码、代码语法高亮、自动缩进、正则搜索替换。\n\n- 拥有图片查看、音乐播放、字体预览、执行脚本、文本对比等功能，在侧拉栏中可方便地查看存储设备、FTP连接、书签、后台、工具等。\n\n- APK 编辑功能，主要有 DEX 编辑，ARSC 编辑，XML 编辑，APK 签名、APK 优化、APK 共存、去除签名校验、RES 资源混淆、RES 反资源混淆、翻译模式等。",
+          "screenshots": [
+            "https://sf0.market.xiaomi.com/thumbnail/webp/rw240q80/AppStore/0cd41057ad97e4ba8a20ad957b9a20f3647ae8b30",
+            "https://sf0.market.xiaomi.com/thumbnail/webp/rw240q80/AppStore/085a7e5f862c94eb0b15b48487f7fece9c6f1b168",
+            "https://sf0.market.xiaomi.com/thumbnail/webp/rw240q80/AppStore/009032ffc17734c65b4dccb58773dbf4315b239e4",
+            "https://sf0.market.xiaomi.com/thumbnail/webp/rw240q80/AppStore/0f4b313560f3d4b67b40a350b095bce8bee56ac49"
+          ],
+          "download_url": "https://pan.mt2.cn/apk/26070303/target28"
+        }
+      ]
+    },
+    {
+      "group_name": "实用工具",
+      "apps": [
+        {
+          "name": "智谱清言",
+          "icon": "https://pp.myapp.com/ma_icon/0/icon_54321899_1782440349/256",
+          "version": "3.6.7",
+          "update_date": "2026-06-26",
+          "desc": "智谱清言帮你\"聪明一点\"，每天少工作一小时。基于中英双语大模型ChatGLM开发，具备以下丰富的能力:\n【通用问答】\n能回答各类问题，涵盖众多领域，您的智能AI助手。\n【媒体写作】\n文章创作、新闻选题、微博宣发、产品PR、APP种草、短报编写、公众号推文、账号规划、提炼总结、采访邀约，你能想到的，这里都有。\n【写作】\n更多创意：写作文、标题生成、广告文案、PPT大纲、开题报告、分镜脚本。\n【学习】\n雅思作文、学习计划、研报大纲、语法修改、论文框架、古风诗词、专业计划、学术研究、英语听力。\n【职场】\n简历框架、工作规划、新闻稿、简历润色、工作总结、面试准备、行业报告、Offer对比、360评估、项目复盘、SWOT分析、合同助手、绩效目标。\n【编程】\n测试用例、ASCI II艺术家、小游戏、H5动画、Linux命令、SQL查询、Json结构化、SQL建表、正则代码。\n更多能力等你解锁发现~\n打造中文版的ChatGPT，提升工作效率，做您的AI助手。
+",
+          "screenshots": [
+            "https://pp.myapp.com/ma_pic2/0/shot_54321899_1_1782440349/550",
+            "https://pp.myapp.com/ma_pic2/0/shot_54321899_2_1782440349/550",
+            "https://pp.myapp.com/ma_pic2/0/shot_54321899_3_1782440349/550",
+            "https://pp.myapp.com/ma_pic2/0/shot_54321899_4_1782440349/550",
+            "https://pp.myapp.com/ma_pic2/0/shot_54321899_5_1782440349/550"
+          ],
+          "download_url": "https://sfile.chatglm.cn/apk/xinyu/android/ChatGLM_3.6.7_guanwang_64.apk"
+        },
+        {
+          "name": "菜鸟云验证",
+          "icon": "https://www.yunzhuru.com/images/indexlogo.png",
+          "version": "1.6.2",
+          "update_date": "2026-06-05",
+          "desc": "圈钱第一步：菜鸟云验证！\n官网：yunzhuru.cn",
+          "screenshots": [
+            "https://icdn.binmt.cc/2607/6a47a06656d9f.jpg",
+            "https://icdn.binmt.cc/2607/6a47a1735259d.jpg",
+            "https://icdn.binmt.cc/2607/6a47a1c315ba8.jpg",
+            "https://icdn.binmt.cc/2607/6a47a2268583f.jpg",
+            "https://icdn.binmt.cc/2607/6a47a0997a5ad.jpg"
+          ],
+          "download_url": "https://release.yunzhuru.com/app/1.6.2.apk"
+        }
+      ]
+    },
+    {
+      "group_name": "VPN梯子",
+      "apps": [
+        {
+          "name": "绿茶VPN 破解版",
+          "icon": "https://icdn.binmt.cc/2607/6a44ec452c217.png",
+          "version": "3.7.1",
+          "update_date": "2026-07-01",
+          "desc": "速度还可以，比较稳定",
+          "screenshots": [
+            "https://icdn.binmt.cc/2607/6a48e6fa89077.jpg",
+            "https://icdn.binmt.cc/2607/6a44ee66c561e.jpg"
+          ],
+          "download_url": "http://pan.daliutv.top:2025/down.php/a5e2aab2940ea4a64281e662076e015d.apk"
+        },
+        {
+          "name": "GoFlyVPN 去广告版",
+          "icon": "https://icdn.binmt.cc/2607/6a450847de8c7.png",
+          "version": "6.0.2",
+          "update_date": "2026-07-04",
+          "desc": "节点非常多，已经去除广告",
+          "screenshots": [
+            "https://icdn.binmt.cc/2607/6a48e6beb8ac6.jpg",
+            "https://icdn.binmt.cc/2607/6a48e67bb8787.jpg"
+          ],
+          "download_url": "https://pan.szfx.top/down.php/8ba472dbe7aa85d19f93679ff6de2e97.zip"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        },
+        {
+          "name": "暂时留空",
+          "icon": "暂时留空",
+          "version": "暂时留空",
+          "update_date": "暂时留空",
+          "desc": "暂时留空",
+          "screenshots": [],
+          "download_url": "暂时留空"
+        }
+      ]
+    }
+  ]
+}
